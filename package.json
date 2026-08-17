@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "packageManager": "pnpm@11.7.0",
   "scripts": {
-    "check": "node --check packages/text-toolkit/index.js && node --check packages/time-toolkit/index.js",
+    "check": "node --check packages/*/index.js",
     "test": "node --test packages/*/*.test.js",
     "pack:all": "pnpm -r pack"
   }
